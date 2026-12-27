@@ -44,8 +44,8 @@ The app keeps no server state; data lives in Neon. It has not been load tested.
 JSON body: name, users, traffic (24 numbers), storageGb, transferGb, osControl, onCampus, sharedWithPeers (optional).
 
 ## Important links
-- Live app: ADD_LINK
-- GitHub: ADD_LINK
+- Live app: https://claudwise-project.vercel.app
+- GitHub: https://github.com/jpsahuofficial78700-creator/Claudwise-Project
 
 ## Declaration of AI tools used
 Claude (Anthropic) wrote the code, tests and this README. ADD any other tools you used.
